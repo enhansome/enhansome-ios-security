@@ -17,11 +17,11 @@
                 "id": 173228436,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T11:05:10Z",
-                "open_issues": 2221,
+                "last_commit": "2026-12-01T14:12:15Z",
+                "open_issues": 2224,
                 "owner": "NationalSecurityAgency",
                 "repo": "ghidra",
-                "stars": 101838,
+                "stars": 101937,
                 "topics": [
                   "disassembler",
                   "reverse-engineering",
@@ -42,11 +42,11 @@
                 "id": 4869294,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T07:01:04Z",
-                "open_issues": 798,
+                "last_commit": "2026-12-02T13:32:30Z",
+                "open_issues": 813,
                 "owner": "radareorg",
                 "repo": "radare2",
-                "stars": 25544,
+                "stars": 25560,
                 "topics": [
                   "binary-analysis",
                   "c",
@@ -74,11 +74,11 @@
                 "id": 104732438,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T10:56:21Z",
-                "open_issues": 504,
+                "last_commit": "2026-12-02T07:13:28Z",
+                "open_issues": 501,
                 "owner": "rizinorg",
                 "repo": "cutter",
-                "stars": 20294,
+                "stars": 20301,
                 "topics": [
                   "cutter",
                   "debugger",
@@ -126,7 +126,7 @@
                 "open_issues": 106,
                 "owner": "AloneMonkey",
                 "repo": "frida-ios-dump",
-                "stars": 4020,
+                "stars": 4023,
                 "topics": [
                   "decrypted",
                   "dumpdecrypted",
@@ -174,7 +174,7 @@
                 "open_issues": 41,
                 "owner": "nygard",
                 "repo": "class-dump",
-                "stars": 3593,
+                "stars": 3594,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:35:43.314Z"
@@ -195,7 +195,7 @@
                 "open_issues": 6,
                 "owner": "ChiChou",
                 "repo": "bagbak",
-                "stars": 1511,
+                "stars": 1510,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:35:43.314Z"
@@ -361,11 +361,11 @@
                 "id": 229842283,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-01T06:02:12Z",
+                "last_commit": "2026-12-02T04:49:02Z",
                 "open_issues": 50,
                 "owner": "abrignoni",
                 "repo": "iLEAPP",
-                "stars": 1478,
+                "stars": 1481,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:35:43.314Z"
@@ -403,7 +403,7 @@
                 "id": 182052450,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-30T09:47:43Z",
+                "last_commit": "2026-12-02T12:23:47Z",
                 "open_issues": 4,
                 "owner": "horsicq",
                 "repo": "XMachOViewer",
@@ -439,7 +439,7 @@
                 "open_issues": 5,
                 "owner": "DeVaukz",
                 "repo": "MachO-Explorer",
-                "stars": 681,
+                "stars": 682,
                 "topics": [
                   "mach-o",
                   "macho",
@@ -510,11 +510,11 @@
                 "id": 9405122,
                 "language": "Meson",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T14:49:29Z",
+                "last_commit": "2026-12-02T13:32:32Z",
                 "open_issues": 1968,
                 "owner": "frida",
                 "repo": "frida",
-                "stars": 23093,
+                "stars": 23108,
                 "topics": [
                   "frida",
                   "instrumentation",
@@ -539,7 +539,7 @@
                 "open_issues": 58,
                 "owner": "sensepost",
                 "repo": "objection",
-                "stars": 9545,
+                "stars": 9544,
                 "topics": [
                   "android",
                   "framework",
@@ -569,7 +569,7 @@
                 "open_issues": 146,
                 "owner": "qilingframework",
                 "repo": "qiling",
-                "stars": 6205,
+                "stars": 6207,
                 "topics": [
                   "analysis",
                   "binary",
@@ -623,7 +623,7 @@
                 "open_issues": 418,
                 "owner": "zhkl0228",
                 "repo": "unidbg",
-                "stars": 5353,
+                "stars": 5355,
                 "topics": [
                   "android",
                   "capstone",
@@ -682,7 +682,7 @@
                 "open_issues": 12,
                 "owner": "m0bilesecurity",
                 "repo": "RMS-Runtime-Mobile-Security",
-                "stars": 3154,
+                "stars": 3156,
                 "topics": [
                   "android-security",
                   "frida",
@@ -726,11 +726,11 @@
                 "id": 35610263,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T08:54:09Z",
-                "open_issues": 37,
+                "last_commit": "2026-12-02T09:53:27Z",
+                "open_issues": 39,
                 "owner": "nowsecure",
                 "repo": "r2frida",
-                "stars": 1459,
+                "stars": 1460,
                 "topics": [
                   "android-security",
                   "dynamic-analysis",
@@ -784,7 +784,7 @@
                 "open_issues": 5,
                 "owner": "iGio90",
                 "repo": "Dwarf",
-                "stars": 1323,
+                "stars": 1324,
                 "topics": [
                   "android",
                   "capstone-engine",
@@ -813,11 +813,11 @@
                 "id": 9340574,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T13:50:28Z",
+                "last_commit": "2026-12-02T13:32:10Z",
                 "open_issues": 203,
                 "owner": "frida",
                 "repo": "frida-gum",
-                "stars": 1053,
+                "stars": 1054,
                 "topics": [
                   "frida",
                   "instrumentation"
@@ -1119,7 +1119,7 @@
             "open_issues": 2,
             "owner": "randorisec",
             "repo": "MobileHackingCheatSheet",
-            "stars": 1705,
+            "stars": 1706,
             "topics": []
           },
           "first_seen": "2026-08-29T00:35:43.314Z"
@@ -1206,7 +1206,7 @@
             "open_issues": 261,
             "owner": "OWASP",
             "repo": "mastg",
-            "stars": 13386,
+            "stars": 13388,
             "topics": [
               "android",
               "android-application",
@@ -1278,7 +1278,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:03:30.455Z",
+    "last_updated": "2026-12-02T13:58:38.565Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome iOS application security resources.",
@@ -1290,7 +1290,7 @@
       "open_issues": 6,
       "owner": "Cy-clon3",
       "repo": "awesome-ios-security",
-      "stars": 679,
+      "stars": 678,
       "topics": [
         "application-security",
         "awesome",
